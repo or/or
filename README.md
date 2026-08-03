@@ -29,6 +29,6 @@ I like programming and puzzles.
 <div align="center">
   <a href="https://github.com/heraldry/heraldicon">
     <img align="center" alt="Heraldicon" width="80"
-         src="https://cdn.heraldicon.org/img/heraldicon-logo.png">
+         src="https://heraldicon.org/img/heraldicon-logo.png">
   </a>
 </div>
